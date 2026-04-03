@@ -1,0 +1,15 @@
+<?php
+/**
+ * SMTP Configuration
+ * Copy this file to smtp_config.php and fill in your SMTP settings
+ */
+
+return [
+    'host' => '',           // e.g., smtp.gmail.com
+    'port' => 587,          // 587 (TLS) or 465 (SSL)
+    'username' => '',       // Your email address
+    'password' => '',        // Your password or app password
+    'encryption' => 'tls',   // 'tls' or 'ssl'
+    'from' => '',           // From email address
+    'from_name' => 'OpenMon Alert'  // From name
+];
