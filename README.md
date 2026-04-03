@@ -2,6 +2,8 @@
 
 A modular system monitoring application with support for GPU, CPU, Memory, Disk, Network, and various application monitoring. Features a centralized alert system with configurable conditions, actions, and fatigue control.
 
+> **Built with [OpenCode](https://opencode.ai)** — This entire project was developed using AI assistance through OpenCode. From architecture design to implementation, every line of code was written interactively with natural language prompts.
+
 ## Features
 
 - **Multi-type Monitoring**: Support for System (GPU, CPU, Memory, Disk, Network) and App (PHP-FPM, Nginx, Emby, Llama.cpp, MariaDB, Docker) monitoring
