@@ -27,6 +27,8 @@ A modular system monitoring application with support for GPU, CPU, Memory, Disk,
 - For CPU temperature: `lm-sensors` (`sensors` command)
 
 ## Installation
+<img width="685" height="421" alt="image" src="https://github.com/user-attachments/assets/1e1c36f7-cc9a-4d25-93d3-cff31784c277" />
+<img width="572" height="577" alt="image" src="https://github.com/user-attachments/assets/d7fbd9a7-0a9f-4579-b49f-da8a4654bbee" />
 
 ### CLI Installation
 
@@ -73,6 +75,9 @@ This will:
 ## Usage
 
 ### Web Interface
+<img width="2559" height="1048" alt="image" src="https://github.com/user-attachments/assets/0cb5709b-27a5-40a9-a1c8-24528cedefc1" />
+<img width="2559" height="859" alt="image" src="https://github.com/user-attachments/assets/a1ac824c-737c-44f1-ad04-9bcb57293ef3" />
+<img width="2559" height="1278" alt="image" src="https://github.com/user-attachments/assets/a264118a-cbf0-4478-9455-966f3e628b66" />
 
 1. Open the web interface in your browser
 2. Login with your admin credentials
@@ -83,6 +88,8 @@ This will:
 7. Click a task name to view its data and charts
 
 ### Alert Management
+<img width="2559" height="1230" alt="image" src="https://github.com/user-attachments/assets/587e35b3-75ce-4025-b9a5-4d46fd5843cc" />
+<img width="1451" height="378" alt="image" src="https://github.com/user-attachments/assets/df76227e-0cb5-457c-817e-b506a0c81fc9" />
 
 1. Click the "+" button in the Alerts sidebar to create an alert
 2. Select the monitored task
@@ -99,6 +106,7 @@ This will:
    - **Cooldown mode**: Suppress for a duration after the first trigger
 
 ### Alert Logs
+<img width="2559" height="630" alt="image" src="https://github.com/user-attachments/assets/10e3c48d-8399-4342-8f0d-c4f9e4570137" />
 
 Click an alert name in the sidebar to view its trigger history. Logs auto-refresh every 10 seconds. Suppressed alerts show an aggregated count (e.g., "Suppressed (5 times)").
 
